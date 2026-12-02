@@ -1,4 +1,4 @@
-// ADev's Loot Filter for PD2, Dark Edition, Updated by DarkHumility. S14 v14.11
+// ADev's Loot Filter for PD2, Dark Edition, Updated by DarkHumility. S14 v14.12
 //twitch.tv/ADevelopment
 //twitch.tv/DarkHumility
 //Filter Levels
@@ -570,6 +570,10 @@ ItemDisplay[cm3 !UNI (MAXDMG>6 AND DEX>0)]: %TAN%Max Dmg %GREEN%dex %BLUE%Grand 
 ItemDisplay[cm3 !UNI (MAXDMG>6 AND STR>0)]: %TAN%Max Dmg %DARK_GREEN%str %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI (MAXDMG>4 AND LIFE>29)]: %TAN%Max Dmg %RED%Life %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI MAXDMG>8]: %TAN%Max Dmg %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (STAT50>90 AND LIFE>0)]: %YELLOW%Light Dmg %RED%Life %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (STAT50>90 AND FRW>0)]: %YELLOW%Light Dmg %ORANGE%frw %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (STAT50>90 AND FHR>0)]: %YELLOW%Light Dmg %ORANGE%FHR %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (STAT50>90)]: %YELLOW%Light Dmg %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI (RES>5 AND LIFE>14)]: %PURPLE%ALL %WHITE%Res %RED%Life %BLUE%Grand Charm 
 ItemDisplay[cm3 !UNI (RES>5 AND FRW>0)]: %PURPLE%ALL %WHITE%Res %ORANGE%frw %BLUE%Grand Charm 
 ItemDisplay[cm3 !UNI (RES>5 AND FHR>0)]: %PURPLE%ALL %WHITE%Res %ORANGE%FHR %BLUE%Grand Charm 
@@ -620,6 +624,10 @@ ItemDisplay[cm2 (MAXDMG>3 AND STR>0)]: %TAN%Max Dmg %DARK_GREEN%str %BLUE%Large 
 ItemDisplay[cm2 (MAXDMG>3 AND FRW>0)]: %TAN%Max Dmg %ORANGE%frw %BLUE%Large Charm
 ItemDisplay[cm2 (MAXDMG>3 AND FHR>0)]: %TAN%Max Dmg %ORANGE%FHR %BLUE%Large Charm
 ItemDisplay[cm2 MAXDMG>4]: %TAN%Max Dmg %BLUE%Large Charm
+ItemDisplay[cm2 !UNI (STAT50>60 AND LIFE>0)]: %YELLOW%Light Dmg %RED%Life %BLUE%Large Charm
+ItemDisplay[cm2 !UNI (STAT50>60 AND FRW>0)]: %YELLOW%Light Dmg %ORANGE%frw %BLUE%Large Charm
+ItemDisplay[cm2 !UNI (STAT50>60 AND FHR>0)]: %YELLOW%Light Dmg %ORANGE%FHR %BLUE%Large Charm
+ItemDisplay[cm2 !UNI (STAT50>60)]: %YELLOW%Light Dmg %BLUE%Large Charm
 ItemDisplay[cm2 !UNI (RES>3 AND FRW>0)]: %PURPLE%ALL %WHITE%Res %ORANGE%frw %BLUE%Large Charm
 ItemDisplay[cm2 !UNI (RES>3 AND FHR>0)]: %PURPLE%ALL %WHITE%Res %ORANGE%FHR %BLUE%Large Charm 
 ItemDisplay[cm2 !UNI (RES>3 AND STR>0)]: %PURPLE%ALL %WHITE%Res %DARK_GREEN%str %BLUE%Large Charm
@@ -690,6 +698,11 @@ ItemDisplay[cm1 (MAXDMG>1 AND FRW>0)]: %TAN%Max Dmg %ORANGE%frw %BLUE%Small Char
 ItemDisplay[cm1 (MAXDMG>1 AND FHR>0)]: %TAN%Max Dmg %ORANGE%FHR %BLUE%Small Charm
 ItemDisplay[cm1 (MAXDMG>1 AND MFIND>4)]: %TAN%Max Dmg %GREEN%MF %BLUE%Small Charm
 ItemDisplay[cm1 MAXDMG>2]: %TAN%Max Dmg %BLUE%Small Charm
+ItemDisplay[cm1 !UNI (STAT50>30 AND LIFE>0)]: %YELLOW%Light Dmg %RED%Life %BLUE%Small Charm
+ItemDisplay[cm1 !UNI (STAT50>30 AND FRW>0)]: %YELLOW%Light Dmg %ORANGE%frw %BLUE%Small Charm
+ItemDisplay[cm1 !UNI (STAT50>30 AND FHR>0)]: %YELLOW%Light Dmg %ORANGE%FHR %BLUE%Small Charm
+ItemDisplay[cm1 !UNI (STAT50>30 AND MFIND>4)]: %YELLOW%Light Dmg %GREEN%MF %BLUE%Small Charm
+ItemDisplay[cm1 !UNI (STAT50>30)]: %YELLOW%Light Dmg %BLUE%Small Charm
 ItemDisplay[cm1 !UNI (RES>0 AND LIFE>0)]: %PURPLE%ALL %WHITE%Res %RED%Life %BLUE%Small Charm
 ItemDisplay[cm1 !UNI (RES>0 AND FRW>0)]: %PURPLE%ALL %WHITE%Res %ORANGE%frw %BLUE%Small Charm
 ItemDisplay[cm1 !UNI (RES>0 AND FHR>0)]: %PURPLE%ALL %WHITE%Res %ORANGE%FHR %BLUE%Small Charm 
