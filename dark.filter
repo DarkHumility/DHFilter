@@ -856,6 +856,27 @@ ItemDisplay[cm3 (TABSK42>0 AND LIFE>0)]: %RED%Life %GOLD%Dru Ele Skiller
 ItemDisplay[cm3 (TABSK48>0 AND LIFE>0)]: %RED%Life %GOLD%Trap Skiller
 ItemDisplay[cm3 (TABSK49>0 AND LIFE>0)]: %RED%Life %GOLD%Shadow Skiller
 ItemDisplay[cm3 (TABSK50>0 AND LIFE>0)]: %RED%Life %GOLD%Martial Skiller
+ItemDisplay[cm3 (TABSK0>0 AND GFIND>29)]: %CORAL%GF %GOLD%Bowa Skiller
+ItemDisplay[cm3 (TABSK1>0 AND GFIND>29)]: %CORAL%GF %GOLD%Passive Skiller
+ItemDisplay[cm3 (TABSK2>0 AND GFIND>29)]: %CORAL%GF %GOLD%Java Skiller
+ItemDisplay[cm3 (TABSK8>0 AND GFIND>29)]: %CORAL%GF %GOLD%Fire Skiller
+ItemDisplay[cm3 (TABSK9>0 AND GFIND>29)]: %CORAL%GF %GOLD%Light Skiller
+ItemDisplay[cm3 (TABSK10>0 AND GFIND>29)]: %CORAL%GF %GOLD%Cold Skiller
+ItemDisplay[cm3 (TABSK16>0 AND GFIND>29)]: %CORAL%GF %GOLD%Curses Skiller
+ItemDisplay[cm3 (TABSK17>0 AND GFIND>29)]: %CORAL%GF %GOLD%P&B Skiller
+ItemDisplay[cm3 (TABSK18>0 AND GFIND>29)]: %CORAL%GF %GOLD%Nec Summon Skiller
+ItemDisplay[cm3 (TABSK24>0 AND GFIND>29)]: %CORAL%GF %GOLD%Pal Combat Skiller
+ItemDisplay[cm3 (TABSK25>0 AND GFIND>29)]: %CORAL%GF %GOLD%Offens Skiller
+ItemDisplay[cm3 (TABSK26>0 AND GFIND>29)]: %CORAL%GF %GOLD%Defens Skiller
+ItemDisplay[cm3 (TABSK34>0 AND GFIND>29)]: %CORAL%GF %GOLD%Warcries Skiller
+ItemDisplay[cm3 (TABSK33>0 AND GFIND>29)]: %CORAL%GF %GOLD%Masteries Skiller
+ItemDisplay[cm3 (TABSK32>0 AND GFIND>29)]: %CORAL%GF %GOLD%Barb Combat Skiller 
+ItemDisplay[cm3 (TABSK40>0 AND GFIND>29)]: %CORAL%GF %GOLD%Dru Summon Skiller
+ItemDisplay[cm3 (TABSK41>0 AND GFIND>29)]: %CORAL%GF %GOLD%ShapeShift Skiller
+ItemDisplay[cm3 (TABSK42>0 AND GFIND>29)]: %CORAL%GF %GOLD%Dru Ele Skiller
+ItemDisplay[cm3 (TABSK48>0 AND GFIND>29)]: %CORAL%GF %GOLD%Trap Skiller
+ItemDisplay[cm3 (TABSK49>0 AND GFIND>29)]: %CORAL%GF %GOLD%Shadow Skiller
+ItemDisplay[cm3 (TABSK50>0 AND GFIND>29)]: %CORAL%GF %GOLD%Martial Skiller
 ItemDisplay[cm3 TABSK0>0]: %GOLD%Bowa Skiller
 ItemDisplay[cm3 TABSK1>0]: %GOLD%Passive Skiller
 ItemDisplay[cm3 TABSK2>0]: %GOLD%Java Skiller
