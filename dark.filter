@@ -564,172 +564,172 @@ ItemDisplay[jew RARE !ID]: %YELLOW%>>%WHITE%>>%YELLOW%%NAME%%WHITE% <<%YELLOW%<<
 ////CHARMS
 //Good Charms
 ItemDisplay[cm3 !UNI (MAXDMG>6 AND LIFE>0)]: %TAN%Max Dmg %RED%Life %BLUE%Grand Charm 
-ItemDisplay[cm3 !UNI (MAXDMG>6 AND FRW>0)]: %TAN%Max Dmg %ORANGE%frw %BLUE%Grand Charm 
+ItemDisplay[cm3 !UNI (MAXDMG>6 AND FRW>0)]: %TAN%Max Dmg %ORANGE%FRW %BLUE%Grand Charm 
 ItemDisplay[cm3 !UNI (MAXDMG>6 AND FHR>0)]: %TAN%Max Dmg %ORANGE%FHR %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI (MAXDMG>6 AND DEX>0)]: %TAN%Max Dmg %GREEN%dex %BLUE%Grand Charm 
-ItemDisplay[cm3 !UNI (MAXDMG>6 AND STR>0)]: %TAN%Max Dmg %DARK_GREEN%str %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (MAXDMG>6 AND DEX>0)]: %TAN%Max Dmg %GREEN%Dex %BLUE%Grand Charm 
+ItemDisplay[cm3 !UNI (MAXDMG>6 AND STR>0)]: %TAN%Max Dmg %DARK_GREEN%Str %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI (MAXDMG>4 AND LIFE>29)]: %TAN%Max Dmg %RED%Life %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI MAXDMG>8]: %TAN%Max Dmg %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI ((STAT50>90 OR STAT51>90) AND LIFE>0)]: %YELLOW%Light Dmg %RED%Life %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI ((STAT50>90 OR STAT51>90) AND FRW>0)]: %YELLOW%Light Dmg %ORANGE%frw %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI ((STAT50>90 OR STAT51>90) AND FRW>0)]: %YELLOW%Light Dmg %ORANGE%FRW %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI ((STAT50>90 OR STAT51>90) AND FHR>0)]: %YELLOW%Light Dmg %ORANGE%FHR %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI (STAT50>90 OR STAT51>90)]: %YELLOW%Light Dmg %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI (RES>5 AND LIFE>14)]: %PURPLE%ALL %WHITE%Res %RED%Life %BLUE%Grand Charm 
-ItemDisplay[cm3 !UNI (RES>5 AND FRW>0)]: %PURPLE%ALL %WHITE%Res %ORANGE%frw %BLUE%Grand Charm 
+ItemDisplay[cm3 !UNI (RES>5 AND FRW>0)]: %PURPLE%ALL %WHITE%Res %ORANGE%FRW %BLUE%Grand Charm 
 ItemDisplay[cm3 !UNI (RES>5 AND FHR>0)]: %PURPLE%ALL %WHITE%Res %ORANGE%FHR %BLUE%Grand Charm 
-ItemDisplay[cm3 !UNI (RES>5 AND DEX>0)]: %PURPLE%ALL %WHITE%Res %GREEN%dex %BLUE%Grand Charm 
-ItemDisplay[cm3 !UNI (RES>5 AND STR>0)]: %PURPLE%ALL %WHITE%Res %DARK_GREEN%str %BLUE%Grand Charm 
+ItemDisplay[cm3 !UNI (RES>5 AND DEX>0)]: %PURPLE%ALL %WHITE%Res %GREEN%Dex %BLUE%Grand Charm 
+ItemDisplay[cm3 !UNI (RES>5 AND STR>0)]: %PURPLE%ALL %WHITE%Res %DARK_GREEN%Str %BLUE%Grand Charm 
 ItemDisplay[cm3 !UNI RES>9]: %PURPLE%ALL %WHITE%Res %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI (FRES>19 AND LIFE>19)]: %RED%Fire %WHITE%Res %RED%Life %BLUE%Grand Charm 
 ItemDisplay[cm3 !UNI (LRES>19 AND LIFE>19)]: %YELLOW%Light %WHITE%Res %RED%Life %BLUE%Grand Charm 
 ItemDisplay[cm3 !UNI (CRES>19 AND LIFE>19)]: %BLUE%Cold %WHITE%Res %RED%Life %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI (PRES>19 AND LIFE>19)]: %GREEN%Psn %WHITE%Res %RED%Life %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI (PRES>19 AND FRW>0)]: %GREEN%Psn %WHITE%Res %ORANGE%frw %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI (FRES>19 AND FRW>0)]: %RED%Fire %WHITE%Res %ORANGE%frw %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI (LRES>19 AND FRW>0)]: %YELLOW%Light %WHITE%Res %ORANGE%frw %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI (CRES>19 AND FRW>0)]: %BLUE%Cold %WHITE%Res %ORANGE%frw %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (PRES>19 AND FRW>0)]: %GREEN%Psn %WHITE%Res %ORANGE%FRW %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (FRES>19 AND FRW>0)]: %RED%Fire %WHITE%Res %ORANGE%FRW %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (LRES>19 AND FRW>0)]: %YELLOW%Light %WHITE%Res %ORANGE%FRW %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (CRES>19 AND FRW>0)]: %BLUE%Cold %WHITE%Res %ORANGE%FRW %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI (PRES>19 AND FHR>0)]: %GREEN%Psn %WHITE%Res %ORANGE%FHR %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI (FRES>19 AND FHR>0)]: %RED%Fire %WHITE%Res %ORANGE%FHR %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI (LRES>19 AND FHR>0)]: %YELLOW%Light %WHITE%Res %ORANGE%FHR %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI (CRES>19 AND FHR>0)]: %BLUE%Cold %WHITE%Res %ORANGE%FHR %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI (PRES>24 AND DEX>0)]: %GREEN%Psn %WHITE%Res %GREEN%dex %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI (FRES>24 AND DEX>0)]: %RED%Fire %WHITE%Res %GREEN%dex %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI (LRES>24 AND DEX>0)]: %YELLOW%Light %WHITE%Res %GREEN%dex %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI (CRES>24 AND DEX>0)]: %BLUE%Cold %WHITE%Res %GREEN%dex %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI (PRES>24 AND STR>0)]: %GREEN%Psn %WHITE%Res %DARK_GREEN%str %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI (FRES>24 AND STR>0)]: %RED%Fire %WHITE%Res %DARK_GREEN%str %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI (LRES>24 AND STR>0)]: %YELLOW%Light %WHITE%Res %DARK_GREEN%str %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI (CRES>24 AND STR>0)]: %BLUE%Cold %WHITE%Res %DARK_GREEN%str %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (PRES>24 AND DEX>0)]: %GREEN%Psn %WHITE%Res %GREEN%Dex %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (FRES>24 AND DEX>0)]: %RED%Fire %WHITE%Res %GREEN%Dex %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (LRES>24 AND DEX>0)]: %YELLOW%Light %WHITE%Res %GREEN%Dex %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (CRES>24 AND DEX>0)]: %BLUE%Cold %WHITE%Res %GREEN%Dex %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (PRES>24 AND STR>0)]: %GREEN%Psn %WHITE%Res %DARK_GREEN%Str %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (FRES>24 AND STR>0)]: %RED%Fire %WHITE%Res %DARK_GREEN%Str %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (LRES>24 AND STR>0)]: %YELLOW%Light %WHITE%Res %DARK_GREEN%Str %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (CRES>24 AND STR>0)]: %BLUE%Cold %WHITE%Res %DARK_GREEN%Str %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI PRES>24]: %GREEN%Psn %WHITE%Res %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI FRES>24]: %RED%Fire %WHITE%Res %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI LRES>24]: %YELLOW%Light %WHITE%Res %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI CRES>24]: %BLUE%Cold %WHITE%Res %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI ((AR>99 AND LIFE>29) OR (AR>60 AND LIFE>34))]: %RED%Life %ORANGE%AR %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI (MANA>39 AND LIFE>29)]: %RED%Life %BLUE%Mana %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI (MANA>39 AND FRW>0)]: %BLUE%Mana %ORANGE%frw %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (MANA>39 AND FRW>0)]: %BLUE%Mana %ORANGE%FRW %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI (MANA>39 AND FHR>0)]: %BLUE%Mana %ORANGE%FHR %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI (MANA>39 AND DEX>0)]: %BLUE%Mana %GREEN%dex %BLUE%Grand Charm
-ItemDisplay[cm3 !UNI (MANA>39 AND STR>0)]: %BLUE%Mana %DARK_GREEN%str %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (MANA>39 AND DEX>0)]: %BLUE%Mana %GREEN%Dex %BLUE%Grand Charm
+ItemDisplay[cm3 !UNI (MANA>39 AND STR>0)]: %BLUE%Mana %DARK_GREEN%Str %BLUE%Grand Charm
 ItemDisplay[cm3 !UNI MANA>49]: %BLUE%Mana %BLUE%Grand Charm
-ItemDisplay[cm2 (IAS>5 AND FHR>0)]: %SAGE%IAS %ORANGE%FHR %BLUE%Large Charm
-ItemDisplay[cm2 (IAS>5 AND FRW>0)]: %SAGE%IAS %ORANGE%frw %BLUE%Large Charm
-ItemDisplay[cm2 (IAS>5 AND LIFE>0)]: %SAGE%IAS %RED%Life %BLUE%Large Charm
-ItemDisplay[cm2 IAS>5]: %SAGE%IAS %BLUE%Large Charm
-ItemDisplay[cm2 (FCR>4 AND FHR>0)]: %TEAL%FCR %ORANGE%FHR %BLUE%Large Charm
-ItemDisplay[cm2 (FCR>4 AND LIFE>0)]: %TEAL%FCR %RED%Life %BLUE%Large Charm
-ItemDisplay[cm2 FCR>4]: %TEAL%FCR %BLUE%Large Charm
+ItemDisplay[cm2 (IAS>4 AND FHR>0)]: %SAGE%IAS %ORANGE%FHR %BLUE%Large Charm
+ItemDisplay[cm2 (IAS>4 AND FRW>0)]: %SAGE%IAS %ORANGE%FRW %BLUE%Large Charm
+ItemDisplay[cm2 (IAS>4 AND LIFE>0)]: %SAGE%IAS %RED%Life %BLUE%Large Charm
+ItemDisplay[cm2 IAS>4]: %SAGE%IAS %BLUE%Large Charm
+ItemDisplay[cm2 (FCR>3 AND FHR>0)]: %TEAL%FCR %ORANGE%FHR %BLUE%Large Charm
+ItemDisplay[cm2 (FCR>3 AND LIFE>0)]: %TEAL%FCR %RED%Life %BLUE%Large Charm
+ItemDisplay[cm2 FCR>3]: %TEAL%FCR %BLUE%Large Charm
 ItemDisplay[cm2 (MAXDMG>3 AND LIFE>0)]: %TAN%Max Dmg %RED%Life %BLUE%Large Charm
-ItemDisplay[cm2 (MAXDMG>3 AND DEX>0)]: %TAN%Max Dmg %GREEN%dex %BLUE%Large Charm
-ItemDisplay[cm2 (MAXDMG>3 AND STR>0)]: %TAN%Max Dmg %DARK_GREEN%str %BLUE%Large Charm
-ItemDisplay[cm2 (MAXDMG>3 AND FRW>0)]: %TAN%Max Dmg %ORANGE%frw %BLUE%Large Charm
+ItemDisplay[cm2 (MAXDMG>3 AND DEX>0)]: %TAN%Max Dmg %GREEN%Dex %BLUE%Large Charm
+ItemDisplay[cm2 (MAXDMG>3 AND STR>0)]: %TAN%Max Dmg %DARK_GREEN%Str %BLUE%Large Charm
+ItemDisplay[cm2 (MAXDMG>3 AND FRW>0)]: %TAN%Max Dmg %ORANGE%FRW %BLUE%Large Charm
 ItemDisplay[cm2 (MAXDMG>3 AND FHR>0)]: %TAN%Max Dmg %ORANGE%FHR %BLUE%Large Charm
 ItemDisplay[cm2 MAXDMG>4]: %TAN%Max Dmg %BLUE%Large Charm
 ItemDisplay[cm2 !UNI ((STAT50>60 OR STAT51>60) AND LIFE>0)]: %YELLOW%Light Dmg %RED%Life %BLUE%Large Charm
 ItemDisplay[cm2 !UNI ((STAT50>60 OR STAT51>60) AND FRW>0)]: %YELLOW%Light Dmg %ORANGE%frw %BLUE%Large Charm
 ItemDisplay[cm2 !UNI ((STAT50>60 OR STAT51>60) AND FHR>0)]: %YELLOW%Light Dmg %ORANGE%FHR %BLUE%Large Charm
 ItemDisplay[cm2 !UNI (STAT50>60 OR STAT51>60)]: %YELLOW%Light Dmg %BLUE%Large Charm
-ItemDisplay[cm2 !UNI (RES>3 AND FRW>0)]: %PURPLE%ALL %WHITE%Res %ORANGE%frw %BLUE%Large Charm
+ItemDisplay[cm2 !UNI (RES>3 AND FRW>0)]: %PURPLE%ALL %WHITE%Res %ORANGE%FRW %BLUE%Large Charm
 ItemDisplay[cm2 !UNI (RES>3 AND FHR>0)]: %PURPLE%ALL %WHITE%Res %ORANGE%FHR %BLUE%Large Charm 
-ItemDisplay[cm2 !UNI (RES>3 AND STR>0)]: %PURPLE%ALL %WHITE%Res %DARK_GREEN%str %BLUE%Large Charm
-ItemDisplay[cm2 !UNI (RES>3 AND DEX>0)]: %PURPLE%ALL %WHITE%Res %GREEN%dex %BLUE%Large Charm
+ItemDisplay[cm2 !UNI (RES>3 AND STR>0)]: %PURPLE%ALL %WHITE%Res %DARK_GREEN%Str %BLUE%Large Charm
+ItemDisplay[cm2 !UNI (RES>3 AND DEX>0)]: %PURPLE%ALL %WHITE%Res %GREEN%Dex %BLUE%Large Charm
 ItemDisplay[cm2 !UNI (RES>3 AND LIFE>19)]: %PURPLE%ALL %WHITE%Res %RED%Life %BLUE%Large Charm
 ItemDisplay[cm2 !UNI RES>5]: %PURPLE%ALL %WHITE%Res %BLUE%Large Charm
 ItemDisplay[cm2 !UNI ((FRES>9 AND LIFE>19) OR (FRES>0 AND LIFE>29))]: %RED%Fire %WHITE%Res %RED%Life %BLUE%Large Charm 
 ItemDisplay[cm2 !UNI ((LRES>9 AND LIFE>19) OR (LRES>0 AND LIFE>29))]: %YELLOW%Light %WHITE%Res %RED%Life %BLUE%Large Charm 
 ItemDisplay[cm2 !UNI ((CRES>9 AND LIFE>19) OR (CRES>0 AND LIFE>29))]: %BLUE%Cold %WHITE%Res %RED%Life %BLUE%Large Charm 
 ItemDisplay[cm2 !UNI ((PRES>9 AND LIFE>19) OR (PRES>0 AND LIFE>29))]: %GREEN%Psn %WHITE%Res %RED%Life %BLUE%Large Charm
-ItemDisplay[cm2 !UNI (PRES>9 AND FRW>0)]: %GREEN%Psn %WHITE%Res %ORANGE%frw %BLUE%Large Charm
-ItemDisplay[cm2 !UNI (FRES>9 AND FRW>0)]: %RED%Fire %WHITE%Res %ORANGE%frw %BLUE%Large Charm
-ItemDisplay[cm2 !UNI (LRES>9 AND FRW>0)]: %YELLOW%Light %WHITE%Res %ORANGE%frw %BLUE%Large Charm 
-ItemDisplay[cm2 !UNI (CRES>9 AND FRW>0)]: %BLUE%Cold %WHITE%Res %ORANGE%frw %BLUE%Large Charm
+ItemDisplay[cm2 !UNI (PRES>9 AND FRW>0)]: %GREEN%Psn %WHITE%Res %ORANGE%FRW %BLUE%Large Charm
+ItemDisplay[cm2 !UNI (FRES>9 AND FRW>0)]: %RED%Fire %WHITE%Res %ORANGE%FRW %BLUE%Large Charm
+ItemDisplay[cm2 !UNI (LRES>9 AND FRW>0)]: %YELLOW%Light %WHITE%Res %ORANGE%FRW %BLUE%Large Charm 
+ItemDisplay[cm2 !UNI (CRES>9 AND FRW>0)]: %BLUE%Cold %WHITE%Res %ORANGE%FRW %BLUE%Large Charm
 ItemDisplay[cm2 !UNI (PRES>9 AND FHR>0)]: %GREEN%Psn %WHITE%Res %ORANGE%FHR %BLUE%Large Charm
 ItemDisplay[cm2 !UNI (FRES>9 AND FHR>0)]: %RED%Fire %WHITE%Res %ORANGE%FHR %BLUE%Large Charm 
 ItemDisplay[cm2 !UNI (LRES>9 AND FHR>0)]: %YELLOW%Light %WHITE%Res %ORANGE%FHR %BLUE%Large Charm 
 ItemDisplay[cm2 !UNI (CRES>9 AND FHR>0)]: %BLUE%Cold %WHITE%Res %ORANGE%FHR %BLUE%Large Charm
-ItemDisplay[cm2 !UNI (PRES>9 AND DEX=5)]: %GREEN%Psn %WHITE%Res %GREEN%dex %BLUE%Large Charm
-ItemDisplay[cm2 !UNI (FRES>9 AND DEX=5)]: %RED%Fire %WHITE%Res %GREEN%dex %BLUE%Large Charm 
-ItemDisplay[cm2 !UNI (LRES>9 AND DEX=5)]: %YELLOW%Light %WHITE%Res %GREEN%dex %BLUE%Large Charm 
-ItemDisplay[cm2 !UNI (CRES>9 AND DEX=5)]: %BLUE%Cold %WHITE%Res %GREEN%dex %BLUE%Large Charm
-ItemDisplay[cm2 !UNI (PRES>9 AND STR=5)]: %GREEN%Psn %WHITE%Res %DARK_GREEN%str %BLUE%Large Charm
-ItemDisplay[cm2 !UNI (FRES>9 AND STR=5)]: %RED%Fire %WHITE%Res %DARK_GREEN%str %BLUE%Large Charm 
-ItemDisplay[cm2 !UNI (LRES>9 AND STR=5)]: %YELLOW%Light %WHITE%Res %DARK_GREEN%str %BLUE%Large Charm 
-ItemDisplay[cm2 !UNI (CRES>9 AND STR=5)]: %BLUE%Cold %WHITE%Res %DARK_GREEN%str %BLUE%Large Charm 
+ItemDisplay[cm2 !UNI (PRES>9 AND DEX=5)]: %GREEN%Psn %WHITE%Res %GREEN%Dex %BLUE%Large Charm
+ItemDisplay[cm2 !UNI (FRES>9 AND DEX=5)]: %RED%Fire %WHITE%Res %GREEN%Dex %BLUE%Large Charm 
+ItemDisplay[cm2 !UNI (LRES>9 AND DEX=5)]: %YELLOW%Light %WHITE%Res %GREEN%Dex %BLUE%Large Charm 
+ItemDisplay[cm2 !UNI (CRES>9 AND DEX=5)]: %BLUE%Cold %WHITE%Res %GREEN%Dex %BLUE%Large Charm
+ItemDisplay[cm2 !UNI (PRES>9 AND STR=5)]: %GREEN%Psn %WHITE%Res %DARK_GREEN%Str %BLUE%Large Charm
+ItemDisplay[cm2 !UNI (FRES>9 AND STR=5)]: %RED%Fire %WHITE%Res %DARK_GREEN%Str %BLUE%Large Charm 
+ItemDisplay[cm2 !UNI (LRES>9 AND STR=5)]: %YELLOW%Light %WHITE%Res %DARK_GREEN%Str %BLUE%Large Charm 
+ItemDisplay[cm2 !UNI (CRES>9 AND STR=5)]: %BLUE%Cold %WHITE%Res %DARK_GREEN%Str %BLUE%Large Charm 
 ItemDisplay[cm2 (STAT357>2 AND LIFE>0)]: %ORANGE%Magic %TAN%Dmg %RED%Life %BLUE%Large Charm
 ItemDisplay[cm2 (STAT329>2 AND LIFE>0)]: %RED%Fire %TAN%Dmg %RED%Life %BLUE%Large Charm
 ItemDisplay[cm2 (STAT330>2 AND LIFE>0)]: %YELLOW%Light %TAN%Dmg %RED%Life %BLUE%Large Charm
 ItemDisplay[cm2 (STAT331>2 AND LIFE>0)]: %BLUE%Cold %TAN%Dmg %RED%Life %BLUE%Large Charm
 ItemDisplay[cm2 (STAT332>2 AND LIFE>0)]: %GREEN%Psn %TAN%Dmg %RED%Life %BLUE%Large Charm
-ItemDisplay[cm2 (STAT357>2 AND FRW>0)]: %ORANGE%Magic %TAN%Dmg %ORANGE%frw %BLUE%Large Charm
-ItemDisplay[cm2 (STAT329>2 AND FRW>0)]: %RED%Fire %TAN%Dmg %ORANGE%frw %BLUE%Large Charm
-ItemDisplay[cm2 (STAT330>2 AND FRW>0)]: %YELLOW%Light %TAN%Dmg %ORANGE%frw %BLUE%Large Charm
-ItemDisplay[cm2 (STAT331>2 AND FRW>0)]: %BLUE%Cold %TAN%Dmg %ORANGE%frw %BLUE%Large Charm
-ItemDisplay[cm2 (STAT332>2 AND FRW>0)]: %GREEN%Psn %TAN%Dmg %ORANGE%frw %BLUE%Large Charm
+ItemDisplay[cm2 (STAT357>2 AND FRW>0)]: %ORANGE%Magic %TAN%Dmg %ORANGE%FRW %BLUE%Large Charm
+ItemDisplay[cm2 (STAT329>2 AND FRW>0)]: %RED%Fire %TAN%Dmg %ORANGE%FRW %BLUE%Large Charm
+ItemDisplay[cm2 (STAT330>2 AND FRW>0)]: %YELLOW%Light %TAN%Dmg %ORANGE%FRW %BLUE%Large Charm
+ItemDisplay[cm2 (STAT331>2 AND FRW>0)]: %BLUE%Cold %TAN%Dmg %ORANGE%FRW %BLUE%Large Charm
+ItemDisplay[cm2 (STAT332>2 AND FRW>0)]: %GREEN%Psn %TAN%Dmg %ORANGE%FRW %BLUE%Large Charm
 ItemDisplay[cm2 (STAT357>2 AND FHR>0)]: %ORANGE%Magic %TAN%Dmg %ORANGE%FHR %BLUE%Large Charm
 ItemDisplay[cm2 (STAT329>2 AND FHR>0)]: %RED%Fire %TAN%Dmg %ORANGE%FHR %BLUE%Large Charm
 ItemDisplay[cm2 (STAT330>2 AND FHR>0)]: %YELLOW%Light %TAN%Dmg %ORANGE%FHR %BLUE%Large Charm
 ItemDisplay[cm2 (STAT331>2 AND FHR>0)]: %BLUE%Cold %TAN%Dmg %ORANGE%FHR %BLUE%Large Charm
 ItemDisplay[cm2 (STAT332>2 AND FHR>0)]: %GREEN%Psn %TAN%Dmg %ORANGE%FHR %BLUE%Large Charm
-ItemDisplay[cm2 (STAT357>2 AND STR>0)]: %ORANGE%Magic %TAN%Dmg %DARK_GREEN%str %BLUE%Large Charm
-ItemDisplay[cm2 (STAT329>2 AND STR>0)]: %RED%Fire %TAN%Dmg %DARK_GREEN%str %BLUE%Large Charm
-ItemDisplay[cm2 (STAT330>2 AND STR>0)]: %YELLOW%Light %TAN%Dmg %DARK_GREEN%str %BLUE%Large Charm
-ItemDisplay[cm2 (STAT331>2 AND STR>0)]: %BLUE%Cold %TAN%Dmg %DARK_GREEN%str %BLUE%Large Charm
-ItemDisplay[cm2 (STAT332>2 AND STR>0)]: %GREEN%Psn %TAN%Dmg %DARK_GREEN%str %BLUE%Large Charm
-ItemDisplay[cm2 (STAT357>2 AND DEX>0)]: %ORANGE%Magic %TAN%Dmg %GREEN%dex %BLUE%Large Charm
-ItemDisplay[cm2 (STAT329>2 AND DEX>0)]: %RED%Fire %TAN%Dmg %GREEN%dex %BLUE%Large Charm
-ItemDisplay[cm2 (STAT330>2 AND DEX>0)]: %YELLOW%Light %TAN%Dmg %GREEN%dex %BLUE%Large Charm
-ItemDisplay[cm2 (STAT331>2 AND DEX>0)]: %BLUE%Cold %TAN%Dmg %GREEN%dex %BLUE%Large Charm
-ItemDisplay[cm2 (STAT332>2 AND DEX>0)]: %GREEN%Psn %TAN%Dmg %GREEN%dex %BLUE%Large Charm
+ItemDisplay[cm2 (STAT357>2 AND STR>0)]: %ORANGE%Magic %TAN%Dmg %DARK_GREEN%Str %BLUE%Large Charm
+ItemDisplay[cm2 (STAT329>2 AND STR>0)]: %RED%Fire %TAN%Dmg %DARK_GREEN%Str %BLUE%Large Charm
+ItemDisplay[cm2 (STAT330>2 AND STR>0)]: %YELLOW%Light %TAN%Dmg %DARK_GREEN%Str %BLUE%Large Charm
+ItemDisplay[cm2 (STAT331>2 AND STR>0)]: %BLUE%Cold %TAN%Dmg %DARK_GREEN%Str %BLUE%Large Charm
+ItemDisplay[cm2 (STAT332>2 AND STR>0)]: %GREEN%Psn %TAN%Dmg %DARK_GREEN%Str %BLUE%Large Charm
+ItemDisplay[cm2 (STAT357>2 AND DEX>0)]: %ORANGE%Magic %TAN%Dmg %GREEN%Dex %BLUE%Large Charm
+ItemDisplay[cm2 (STAT329>2 AND DEX>0)]: %RED%Fire %TAN%Dmg %GREEN%Dex %BLUE%Large Charm
+ItemDisplay[cm2 (STAT330>2 AND DEX>0)]: %YELLOW%Light %TAN%Dmg %GREEN%Dex %BLUE%Large Charm
+ItemDisplay[cm2 (STAT331>2 AND DEX>0)]: %BLUE%Cold %TAN%Dmg %GREEN%Dex %BLUE%Large Charm
+ItemDisplay[cm2 (STAT332>2 AND DEX>0)]: %GREEN%Psn %TAN%Dmg %GREEN%Dex %BLUE%Large Charm
 ItemDisplay[cm2 STAT357>2]: %ORANGE%Magic %TAN%Dmg %BLUE%Large Charm
 ItemDisplay[cm2 STAT329>2]: %RED%Fire %TAN%Dmg %BLUE%Large Charm
 ItemDisplay[cm2 STAT330>2]: %YELLOW%Light %TAN%Dmg %BLUE%Large Charm
 ItemDisplay[cm2 STAT331>2]: %BLUE%Cold %TAN%Dmg %BLUE%Large Charm
 ItemDisplay[cm2 STAT332>2]: %GREEN%Psn %TAN%Dmg %BLUE%Large Charm
 ItemDisplay[cm2 !UNI (MANA>19 AND LIFE>19)]: %RED%Life %BLUE%Mana %BLUE%Large Charm
-ItemDisplay[cm2 !UNI (MANA>24 AND FRW>0)]: %BLUE%Mana %ORANGE%frw %BLUE%Large Charm
+ItemDisplay[cm2 !UNI (MANA>24 AND FRW>0)]: %BLUE%Mana %ORANGE%FRW %BLUE%Large Charm
 ItemDisplay[cm2 !UNI (MANA>24 AND FHR>0)]: %BLUE%Mana %ORANGE%FHR %BLUE%Large Charm
-ItemDisplay[cm2 !UNI (MANA>24 AND DEX=5)]: %BLUE%Mana %GREEN%dex %BLUE%Large Charm
-ItemDisplay[cm2 !UNI (MANA>24 AND STR=5)]: %BLUE%Mana %DARK_GREEN%str %BLUE%Large Charm
+ItemDisplay[cm2 !UNI (MANA>24 AND DEX=5)]: %BLUE%Mana %GREEN%Dex %BLUE%Large Charm
+ItemDisplay[cm2 !UNI (MANA>24 AND STR=5)]: %BLUE%Mana %DARK_GREEN%Str %BLUE%Large Charm
 ItemDisplay[cm2 !UNI MANA>29]: %BLUE%Mana %BLUE%Large Charm
 ItemDisplay[cm2 !UNI LIFE>29]: %RED%Life %BLUE%Large Charm
 ItemDisplay[cm1 (MAXDMG>1 AND LIFE>9)]: %TAN%Max Dmg %RED%Life %BLUE%Small Charm
-ItemDisplay[cm1 (MAXDMG>1 AND DEX=2)]: %TAN%Max Dmg %GREEN%dex %BLUE%Small Charm
-ItemDisplay[cm1 (MAXDMG>1 AND STR=2)]: %TAN%Max Dmg %DARK_GREEN%str %BLUE%Small Charm
-ItemDisplay[cm1 (MAXDMG>1 AND FRW>0)]: %TAN%Max Dmg %ORANGE%frw %BLUE%Small Charm
+ItemDisplay[cm1 (MAXDMG>1 AND DEX=2)]: %TAN%Max Dmg %GREEN%Dex %BLUE%Small Charm
+ItemDisplay[cm1 (MAXDMG>1 AND STR=2)]: %TAN%Max Dmg %DARK_GREEN%Str %BLUE%Small Charm
+ItemDisplay[cm1 (MAXDMG>1 AND FRW>0)]: %TAN%Max Dmg %ORANGE%FRW %BLUE%Small Charm
 ItemDisplay[cm1 (MAXDMG>1 AND FHR>0)]: %TAN%Max Dmg %ORANGE%FHR %BLUE%Small Charm
 ItemDisplay[cm1 (MAXDMG>1 AND MFIND>4)]: %TAN%Max Dmg %GREEN%MF %BLUE%Small Charm
 ItemDisplay[cm1 MAXDMG>2]: %TAN%Max Dmg %BLUE%Small Charm
 ItemDisplay[cm1 !UNI ((STAT50>30 OR STAT51>30) AND LIFE>0)]: %YELLOW%Light Dmg %RED%Life %BLUE%Small Charm
-ItemDisplay[cm1 !UNI ((STAT50>30 OR STAT51>30) AND FRW>0)]: %YELLOW%Light Dmg %ORANGE%frw %BLUE%Small Charm
+ItemDisplay[cm1 !UNI ((STAT50>30 OR STAT51>30) AND FRW>0)]: %YELLOW%Light Dmg %ORANGE%FRW %BLUE%Small Charm
 ItemDisplay[cm1 !UNI ((STAT50>30 OR STAT51>30) AND FHR>0)]: %YELLOW%Light Dmg %ORANGE%FHR %BLUE%Small Charm
 ItemDisplay[cm1 !UNI ((STAT50>30 OR STAT51>30) AND MFIND>4)]: %YELLOW%Light Dmg %GREEN%MF %BLUE%Small Charm
 ItemDisplay[cm1 !UNI (STAT50>30 OR STAT51>30)]: %YELLOW%Light Dmg %BLUE%Small Charm
 ItemDisplay[cm1 !UNI (RES>0 AND LIFE>0)]: %PURPLE%ALL %WHITE%Res %RED%Life %BLUE%Small Charm
-ItemDisplay[cm1 !UNI (RES>0 AND FRW>0)]: %PURPLE%ALL %WHITE%Res %ORANGE%frw %BLUE%Small Charm
+ItemDisplay[cm1 !UNI (RES>0 AND FRW>0)]: %PURPLE%ALL %WHITE%Res %ORANGE%FRW %BLUE%Small Charm
 ItemDisplay[cm1 !UNI (RES>0 AND FHR>0)]: %PURPLE%ALL %WHITE%Res %ORANGE%FHR %BLUE%Small Charm 
-ItemDisplay[cm1 !UNI (RES>0 AND DEX=2)]: %PURPLE%ALL %WHITE%Res %GREEN%dex %BLUE%Small Charm
-ItemDisplay[cm1 !UNI (RES>0 AND STR=2)]: %PURPLE%ALL %WHITE%Res %DARK_GREEN%str %BLUE%Small Charm 
+ItemDisplay[cm1 !UNI (RES>0 AND DEX=2)]: %PURPLE%ALL %WHITE%Res %GREEN%Dex %BLUE%Small Charm
+ItemDisplay[cm1 !UNI (RES>0 AND STR=2)]: %PURPLE%ALL %WHITE%Res %DARK_GREEN%Str %BLUE%Small Charm 
 ItemDisplay[cm1 !UNI (RES>0 AND MFIND>4)]: %PURPLE%ALL %WHITE%Res %GREEN%MF %BLUE%Small Charm
 ItemDisplay[cm1 !UNI RES>0]: %PURPLE%ALL %WHITE%Res %BLUE%Small Charm
 ItemDisplay[cm1 !UNI ((FRES>9 AND LIFE>0) OR (FRES>4 AND LIFE>9) OR (FRES>0 AND LIFE>14))]: %RED%Fire %WHITE%Res %RED%Life %BLUE%Small Charm 
 ItemDisplay[cm1 !UNI ((LRES>9 AND LIFE>0) OR (LRES>4 AND LIFE>9) OR (LRES>0 AND LIFE>14))]: %YELLOW%Light %WHITE%Res %RED%Life %BLUE%Small Charm 
 ItemDisplay[cm1 !UNI ((CRES>9 AND LIFE>0) OR (CRES>4 AND LIFE>9) OR (CRES>0 AND LIFE>14))]: %BLUE%Cold %WHITE%Res %RED%Life %BLUE%Small Charm 
 ItemDisplay[cm1 !UNI ((PRES>9 AND LIFE>0) OR (PRES>4 AND LIFE>9) OR (PRES>0 AND LIFE>14))]: %GREEN%Psn %WHITE%Res %RED%Life %BLUE%Small Charm 
-ItemDisplay[cm1 !UNI (FRES>7 AND FRW>0)]: %RED%Fire %WHITE%Res %ORANGE%frw %BLUE%Small Charm 
-ItemDisplay[cm1 !UNI (LRES>7 AND FRW>0)]: %YELLOW%Light %WHITE%Res %ORANGE%frw %BLUE%Small Charm
-ItemDisplay[cm1 !UNI (CRES>7 AND FRW>0)]: %BLUE%Cold %WHITE%Res %ORANGE%frw %BLUE%Small Charm
-ItemDisplay[cm1 !UNI (PRES>7 AND FRW>0)]: %GREEN%Psn %WHITE%Res %ORANGE%frw %BLUE%Small Charm 
+ItemDisplay[cm1 !UNI (FRES>7 AND FRW>0)]: %RED%Fire %WHITE%Res %ORANGE%FRW %BLUE%Small Charm 
+ItemDisplay[cm1 !UNI (LRES>7 AND FRW>0)]: %YELLOW%Light %WHITE%Res %ORANGE%FRW %BLUE%Small Charm
+ItemDisplay[cm1 !UNI (CRES>7 AND FRW>0)]: %BLUE%Cold %WHITE%Res %ORANGE%FRW %BLUE%Small Charm
+ItemDisplay[cm1 !UNI (PRES>7 AND FRW>0)]: %GREEN%Psn %WHITE%Res %ORANGE%FRW %BLUE%Small Charm 
 ItemDisplay[cm1 !UNI (FRES>4 AND FHR>0)]: %RED%Fire %WHITE%Res %ORANGE%FHR %BLUE%Small Charm
 ItemDisplay[cm1 !UNI (LRES>4 AND FHR>0)]: %YELLOW%Light %WHITE%Res %ORANGE%FHR %BLUE%Small Charm 
 ItemDisplay[cm1 !UNI (CRES>4 AND FHR>0)]: %BLUE%Cold %WHITE%Res %ORANGE%FHR %BLUE%Small Charm 
 ItemDisplay[cm1 !UNI (PRES>4 AND FHR>0)]: %GREEN%Psn %WHITE%Res %ORANGE%FHR %BLUE%Small Charm
-ItemDisplay[cm1 !UNI (FRES>9 AND STR=2)]: %RED%Fire %WHITE%Res %DARK_GREEN%str %BLUE%Small Charm 
-ItemDisplay[cm1 !UNI (LRES>9 AND STR=2)]: %YELLOW%Light %WHITE%Res %DARK_GREEN%str %BLUE%Small Charm 
-ItemDisplay[cm1 !UNI (CRES>9 AND STR=2)]: %BLUE%Cold %WHITE%Res %DARK_GREEN%str %BLUE%Small Charm 
-ItemDisplay[cm1 !UNI (PRES>9 AND STR=2)]: %GREEN%Psn %WHITE%Res %DARK_GREEN%str %BLUE%Small Charm 
-ItemDisplay[cm1 !UNI (FRES>9 AND DEX=2)]: %RED%Fire %WHITE%Res %GREEN%dex %BLUE%Small Charm
-ItemDisplay[cm1 !UNI (LRES>9 AND DEX=2)]: %YELLOW%Light %WHITE%Res %GREEN%dex %BLUE%Small Charm 
-ItemDisplay[cm1 !UNI (CRES>9 AND DEX=2)]: %BLUE%Cold %WHITE%Res %GREEN%dex %BLUE%Small Charm 
-ItemDisplay[cm1 !UNI (PRES>9 AND DEX=2)]: %GREEN%Psn %WHITE%Res %GREEN%dex %BLUE%Small Charm  
+ItemDisplay[cm1 !UNI (FRES>9 AND STR=2)]: %RED%Fire %WHITE%Res %DARK_GREEN%Str %BLUE%Small Charm 
+ItemDisplay[cm1 !UNI (LRES>9 AND STR=2)]: %YELLOW%Light %WHITE%Res %DARK_GREEN%Str %BLUE%Small Charm 
+ItemDisplay[cm1 !UNI (CRES>9 AND STR=2)]: %BLUE%Cold %WHITE%Res %DARK_GREEN%Str %BLUE%Small Charm 
+ItemDisplay[cm1 !UNI (PRES>9 AND STR=2)]: %GREEN%Psn %WHITE%Res %DARK_GREEN%Str %BLUE%Small Charm 
+ItemDisplay[cm1 !UNI (FRES>9 AND DEX=2)]: %RED%Fire %WHITE%Res %GREEN%Dex %BLUE%Small Charm
+ItemDisplay[cm1 !UNI (LRES>9 AND DEX=2)]: %YELLOW%Light %WHITE%Res %GREEN%Dex %BLUE%Small Charm 
+ItemDisplay[cm1 !UNI (CRES>9 AND DEX=2)]: %BLUE%Cold %WHITE%Res %GREEN%Dex %BLUE%Small Charm 
+ItemDisplay[cm1 !UNI (PRES>9 AND DEX=2)]: %GREEN%Psn %WHITE%Res %GREEN%Dex %BLUE%Small Charm  
 ItemDisplay[cm1 !UNI ((FRES>9 AND MFIND>0) OR (FRES>6 AND MFIND>3) OR (FRES>0 AND MFIND>5))]: %RED%Fire %WHITE%Res %GREEN%MF %BLUE%Small Charm 
 ItemDisplay[cm1 !UNI ((LRES>9 AND MFIND>0) OR (LRES>6 AND MFIND>3) OR (LRES>0 AND MFIND>5))]: %YELLOW%Light %WHITE%Res %GREEN%MF %BLUE%Small Charm 
 ItemDisplay[cm1 !UNI ((CRES>9 AND MFIND>0) OR (CRES>6 AND MFIND>3) OR (CRES>0 AND MFIND>5))]: %BLUE%Cold %WHITE%Res %GREEN%MF %BLUE%Small Charm 
@@ -744,55 +744,55 @@ ItemDisplay[cm1 MFIND>5]: %GREEN%MF %BLUE%Small Charm
 ItemDisplay[cm1 (DEF>19 AND LIFE>14)]: %RED%Life %WHITE%Def %BLUE%Small Charm
 ItemDisplay[cm1 !UNI (MANA>9 AND LIFE>9)]: %RED%Life %BLUE%Mana %BLUE%Small Charm
 ItemDisplay[cm1 !UNI (LIFE>14 AND AR>19)]: %RED%Life %ORANGE%AR %BLUE%Small Charm
-ItemDisplay[cm1 !UNI (MANA>12 AND FRW>0)]: %BLUE%Mana %ORANGE%frw %BLUE%Small Charm
+ItemDisplay[cm1 !UNI (MANA>12 AND FRW>0)]: %BLUE%Mana %ORANGE%FRW %BLUE%Small Charm
 ItemDisplay[cm1 !UNI (MANA>12 AND FHR>0)]: %BLUE%Mana %ORANGE%FHR %BLUE%Small Charm
-ItemDisplay[cm1 !UNI (MANA>12 AND DEX=2)]: %BLUE%Mana %GREEN%dex %BLUE%Small Charm
-ItemDisplay[cm1 !UNI (MANA>12 AND STR=2)]: %BLUE%Mana %DARK_GREEN%str %BLUE%Small Charm
+ItemDisplay[cm1 !UNI (MANA>12 AND DEX=2)]: %BLUE%Mana %GREEN%Dex %BLUE%Small Charm
+ItemDisplay[cm1 !UNI (MANA>12 AND STR=2)]: %BLUE%Mana %DARK_GREEN%Str %BLUE%Small Charm
 ItemDisplay[cm1 !UNI MANA>15]: %BLUE%Mana %BLUE%Small Charm
 ItemDisplay[cm1 !UNI LIFE>14]: %RED%Life %BLUE%Small Charm
 //Skillers
-ItemDisplay[cm3 (TABSK0>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Bowa Skiller
-ItemDisplay[cm3 (TABSK1>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Passive Skiller
-ItemDisplay[cm3 (TABSK2>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Java Skiller
-ItemDisplay[cm3 (TABSK8>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Fire Skiller
-ItemDisplay[cm3 (TABSK9>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Light Skiller
-ItemDisplay[cm3 (TABSK10>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Cold Skiller
-ItemDisplay[cm3 (TABSK16>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Curses Skiller
-ItemDisplay[cm3 (TABSK17>0 AND STR>0)]: %DARK_GREEN%str %GOLD%P&B Skiller
-ItemDisplay[cm3 (TABSK18>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Nec Summon Skiller
-ItemDisplay[cm3 (TABSK24>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Pal Combat Skiller
-ItemDisplay[cm3 (TABSK25>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Offens Skiller
-ItemDisplay[cm3 (TABSK26>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Defens Skiller
-ItemDisplay[cm3 (TABSK34>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Warcries Skiller
-ItemDisplay[cm3 (TABSK33>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Masteries Skiller
-ItemDisplay[cm3 (TABSK32>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Barb Combat Skiller
-ItemDisplay[cm3 (TABSK40>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Dru Summon Skiller
-ItemDisplay[cm3 (TABSK41>0 AND STR>0)]: %DARK_GREEN%str %GOLD%ShapeShift Skiller
-ItemDisplay[cm3 (TABSK42>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Dru Ele Skiller
-ItemDisplay[cm3 (TABSK48>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Trap Skiller
-ItemDisplay[cm3 (TABSK49>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Shadow Skiller
-ItemDisplay[cm3 (TABSK50>0 AND STR>0)]: %DARK_GREEN%str %GOLD%Martial Skiller
-ItemDisplay[cm3 (TABSK0>0 AND DEX>0)]: %GREEN%dex %GOLD%Bowa Skiller
-ItemDisplay[cm3 (TABSK1>0 AND DEX>0)]: %GREEN%dex %GOLD%Passive Skiller
-ItemDisplay[cm3 (TABSK2>0 AND DEX>0)]: %GREEN%dex %GOLD%Java Skiller
-ItemDisplay[cm3 (TABSK8>0 AND DEX>0)]: %GREEN%dex %GOLD%Fire Skiller
-ItemDisplay[cm3 (TABSK9>0 AND DEX>0)]: %GREEN%dex %GOLD%Light Skiller
-ItemDisplay[cm3 (TABSK10>0 AND DEX>0)]: %GREEN%dex %GOLD%Cold Skiller
-ItemDisplay[cm3 (TABSK16>0 AND DEX>0)]: %GREEN%dex %GOLD%Curses Skiller
-ItemDisplay[cm3 (TABSK17>0 AND DEX>0)]: %GREEN%dex %GOLD%P&B Skiller
-ItemDisplay[cm3 (TABSK18>0 AND DEX>0)]: %GREEN%dex %GOLD%Nec Summon Skiller
-ItemDisplay[cm3 (TABSK24>0 AND DEX>0)]: %GREEN%dex %GOLD%Pal Combat Skiller
-ItemDisplay[cm3 (TABSK25>0 AND DEX>0)]: %GREEN%dex %GOLD%Offens Skiller
-ItemDisplay[cm3 (TABSK26>0 AND DEX>0)]: %GREEN%dex %GOLD%Defens Skiller
-ItemDisplay[cm3 (TABSK34>0 AND DEX>0)]: %GREEN%dex %GOLD%Warcries Skiller
-ItemDisplay[cm3 (TABSK33>0 AND DEX>0)]: %GREEN%dex %GOLD%Masteries Skiller
-ItemDisplay[cm3 (TABSK32>0 AND DEX>0)]: %GREEN%dex %GOLD%Barb Combat Skiller
-ItemDisplay[cm3 (TABSK40>0 AND DEX>0)]: %GREEN%dex %GOLD%Dru Summon Skiller
-ItemDisplay[cm3 (TABSK41>0 AND DEX>0)]: %GREEN%dex %GOLD%ShapeShift Skiller
-ItemDisplay[cm3 (TABSK42>0 AND DEX>0)]: %GREEN%dex %GOLD%Dru Ele Skiller
-ItemDisplay[cm3 (TABSK48>0 AND DEX>0)]: %GREEN%dex %GOLD%Trap Skiller
-ItemDisplay[cm3 (TABSK49>0 AND DEX>0)]: %GREEN%dex %GOLD%Shadow Skiller
-ItemDisplay[cm3 (TABSK50>0 AND DEX>0)]: %GREEN%dex %GOLD%Martial Skiller
+ItemDisplay[cm3 (TABSK0>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Bowa Skiller
+ItemDisplay[cm3 (TABSK1>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Passive Skiller
+ItemDisplay[cm3 (TABSK2>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Java Skiller
+ItemDisplay[cm3 (TABSK8>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Fire Skiller
+ItemDisplay[cm3 (TABSK9>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Light Skiller
+ItemDisplay[cm3 (TABSK10>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Cold Skiller
+ItemDisplay[cm3 (TABSK16>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Curses Skiller
+ItemDisplay[cm3 (TABSK17>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%P&B Skiller
+ItemDisplay[cm3 (TABSK18>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Nec Summon Skiller
+ItemDisplay[cm3 (TABSK24>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Pal Combat Skiller
+ItemDisplay[cm3 (TABSK25>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Offens Skiller
+ItemDisplay[cm3 (TABSK26>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Defens Skiller
+ItemDisplay[cm3 (TABSK34>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Warcries Skiller
+ItemDisplay[cm3 (TABSK33>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Masteries Skiller
+ItemDisplay[cm3 (TABSK32>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Barb Combat Skiller
+ItemDisplay[cm3 (TABSK40>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Dru Summon Skiller
+ItemDisplay[cm3 (TABSK41>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%ShapeShift Skiller
+ItemDisplay[cm3 (TABSK42>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Dru Ele Skiller
+ItemDisplay[cm3 (TABSK48>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Trap Skiller
+ItemDisplay[cm3 (TABSK49>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Shadow Skiller
+ItemDisplay[cm3 (TABSK50>0 AND STR>0)]: %DARK_GREEN%Str %GOLD%Martial Skiller
+ItemDisplay[cm3 (TABSK0>0 AND DEX>0)]: %GREEN%Dex %GOLD%Bowa Skiller
+ItemDisplay[cm3 (TABSK1>0 AND DEX>0)]: %GREEN%Dex %GOLD%Passive Skiller
+ItemDisplay[cm3 (TABSK2>0 AND DEX>0)]: %GREEN%Dex %GOLD%Java Skiller
+ItemDisplay[cm3 (TABSK8>0 AND DEX>0)]: %GREEN%Dex %GOLD%Fire Skiller
+ItemDisplay[cm3 (TABSK9>0 AND DEX>0)]: %GREEN%Dex %GOLD%Light Skiller
+ItemDisplay[cm3 (TABSK10>0 AND DEX>0)]: %GREEN%Dex %GOLD%Cold Skiller
+ItemDisplay[cm3 (TABSK16>0 AND DEX>0)]: %GREEN%Dex %GOLD%Curses Skiller
+ItemDisplay[cm3 (TABSK17>0 AND DEX>0)]: %GREEN%Dex %GOLD%P&B Skiller
+ItemDisplay[cm3 (TABSK18>0 AND DEX>0)]: %GREEN%Dex %GOLD%Nec Summon Skiller
+ItemDisplay[cm3 (TABSK24>0 AND DEX>0)]: %GREEN%Dex %GOLD%Pal Combat Skiller
+ItemDisplay[cm3 (TABSK25>0 AND DEX>0)]: %GREEN%Dex %GOLD%Offens Skiller
+ItemDisplay[cm3 (TABSK26>0 AND DEX>0)]: %GREEN%Dex %GOLD%Defens Skiller
+ItemDisplay[cm3 (TABSK34>0 AND DEX>0)]: %GREEN%Dex %GOLD%Warcries Skiller
+ItemDisplay[cm3 (TABSK33>0 AND DEX>0)]: %GREEN%Dex %GOLD%Masteries Skiller
+ItemDisplay[cm3 (TABSK32>0 AND DEX>0)]: %GREEN%Dex %GOLD%Barb Combat Skiller
+ItemDisplay[cm3 (TABSK40>0 AND DEX>0)]: %GREEN%Dex %GOLD%Dru Summon Skiller
+ItemDisplay[cm3 (TABSK41>0 AND DEX>0)]: %GREEN%Dex %GOLD%ShapeShift Skiller
+ItemDisplay[cm3 (TABSK42>0 AND DEX>0)]: %GREEN%Dex %GOLD%Dru Ele Skiller
+ItemDisplay[cm3 (TABSK48>0 AND DEX>0)]: %GREEN%Dex %GOLD%Trap Skiller
+ItemDisplay[cm3 (TABSK49>0 AND DEX>0)]: %GREEN%Dex %GOLD%Shadow Skiller
+ItemDisplay[cm3 (TABSK50>0 AND DEX>0)]: %GREEN%Dex %GOLD%Martial Skiller
 ItemDisplay[cm3 (TABSK0>0 AND FHR>0)]: %ORANGE%FHR %GOLD%Bowa Skiller
 ItemDisplay[cm3 (TABSK1>0 AND FHR>0)]: %ORANGE%FHR %GOLD%Passive Skiller
 ItemDisplay[cm3 (TABSK2>0 AND FHR>0)]: %ORANGE%FHR %GOLD%Java Skiller
@@ -814,27 +814,27 @@ ItemDisplay[cm3 (TABSK42>0 AND FHR>0)]: %ORANGE%FHR %GOLD%Dru Ele Skiller
 ItemDisplay[cm3 (TABSK48>0 AND FHR>0)]: %ORANGE%FHR %GOLD%Trap Skiller
 ItemDisplay[cm3 (TABSK49>0 AND FHR>0)]: %ORANGE%FHR %GOLD%Shadow Skiller
 ItemDisplay[cm3 (TABSK50>0 AND FHR>0)]: %ORANGE%FHR %GOLD%Martial Skiller
-ItemDisplay[cm3 (TABSK0>0 AND FRW>0)]: %ORANGE%frw %GOLD%Bowa Skiller
-ItemDisplay[cm3 (TABSK1>0 AND FRW>0)]: %ORANGE%frw %GOLD%Passive Skiller
-ItemDisplay[cm3 (TABSK2>0 AND FRW>0)]: %ORANGE%frw %GOLD%Java Skiller
-ItemDisplay[cm3 (TABSK8>0 AND FRW>0)]: %ORANGE%frw %GOLD%Fire Skiller
-ItemDisplay[cm3 (TABSK9>0 AND FRW>0)]: %ORANGE%frw %GOLD%Light Skiller
-ItemDisplay[cm3 (TABSK10>0 AND FRW>0)]: %ORANGE%frw %GOLD%Cold Skiller
-ItemDisplay[cm3 (TABSK16>0 AND FRW>0)]: %ORANGE%frw %GOLD%Curses Skiller
-ItemDisplay[cm3 (TABSK17>0 AND FRW>0)]: %ORANGE%frw %GOLD%P&B Skiller
-ItemDisplay[cm3 (TABSK18>0 AND FRW>0)]: %ORANGE%frw %GOLD%Nec Summon Skiller
-ItemDisplay[cm3 (TABSK24>0 AND FRW>0)]: %ORANGE%frw %GOLD%Pal Combat Skiller
-ItemDisplay[cm3 (TABSK25>0 AND FRW>0)]: %ORANGE%frw %GOLD%Offens Skiller
-ItemDisplay[cm3 (TABSK26>0 AND FRW>0)]: %ORANGE%frw %GOLD%Defens Skiller
-ItemDisplay[cm3 (TABSK34>0 AND FRW>0)]: %ORANGE%frw %GOLD%Warcries Skiller
-ItemDisplay[cm3 (TABSK33>0 AND FRW>0)]: %ORANGE%frw %GOLD%Masteries Skiller
-ItemDisplay[cm3 (TABSK32>0 AND FRW>0)]: %ORANGE%frw %GOLD%Barb Combat Skiller
-ItemDisplay[cm3 (TABSK40>0 AND FRW>0)]: %ORANGE%frw %GOLD%Dru Summon Skiller
-ItemDisplay[cm3 (TABSK41>0 AND FRW>0)]: %ORANGE%frw %GOLD%ShapeShift Skiller
-ItemDisplay[cm3 (TABSK42>0 AND FRW>0)]: %ORANGE%frw %GOLD%Dru Ele Skiller
-ItemDisplay[cm3 (TABSK48>0 AND FRW>0)]: %ORANGE%frw %GOLD%Trap Skiller
-ItemDisplay[cm3 (TABSK49>0 AND FRW>0)]: %ORANGE%frw %GOLD%Shadow Skiller
-ItemDisplay[cm3 (TABSK50>0 AND FRW>0)]: %ORANGE%frw %GOLD%Martial Skiller
+ItemDisplay[cm3 (TABSK0>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Bowa Skiller
+ItemDisplay[cm3 (TABSK1>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Passive Skiller
+ItemDisplay[cm3 (TABSK2>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Java Skiller
+ItemDisplay[cm3 (TABSK8>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Fire Skiller
+ItemDisplay[cm3 (TABSK9>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Light Skiller
+ItemDisplay[cm3 (TABSK10>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Cold Skiller
+ItemDisplay[cm3 (TABSK16>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Curses Skiller
+ItemDisplay[cm3 (TABSK17>0 AND FRW>0)]: %ORANGE%FRW %GOLD%P&B Skiller
+ItemDisplay[cm3 (TABSK18>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Nec Summon Skiller
+ItemDisplay[cm3 (TABSK24>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Pal Combat Skiller
+ItemDisplay[cm3 (TABSK25>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Offens Skiller
+ItemDisplay[cm3 (TABSK26>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Defens Skiller
+ItemDisplay[cm3 (TABSK34>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Warcries Skiller
+ItemDisplay[cm3 (TABSK33>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Masteries Skiller
+ItemDisplay[cm3 (TABSK32>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Barb Combat Skiller
+ItemDisplay[cm3 (TABSK40>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Dru Summon Skiller
+ItemDisplay[cm3 (TABSK41>0 AND FRW>0)]: %ORANGE%FRW %GOLD%ShapeShift Skiller
+ItemDisplay[cm3 (TABSK42>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Dru Ele Skiller
+ItemDisplay[cm3 (TABSK48>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Trap Skiller
+ItemDisplay[cm3 (TABSK49>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Shadow Skiller
+ItemDisplay[cm3 (TABSK50>0 AND FRW>0)]: %ORANGE%FRW %GOLD%Martial Skiller
 ItemDisplay[cm3 (TABSK0>0 AND LIFE>0)]: %RED%Life %GOLD%Bowa Skiller
 ItemDisplay[cm3 (TABSK1>0 AND LIFE>0)]: %RED%Life %GOLD%Passive Skiller
 ItemDisplay[cm3 (TABSK2>0 AND LIFE>0)]: %RED%Life %GOLD%Java Skiller
