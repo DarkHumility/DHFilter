@@ -13,7 +13,7 @@ ItemDisplayFilterName[]: Removes Large Charms, Magic Amulets, & Flawless Gems
 ItemDisplay[(MAG (WEAPON OR ARMOR OR rin OR aqv OR cqv OR aqv2 OR cqv2 OR aqv3 OR cqv3) AND (ETH OR !ETH) !EQ7 !am3 !am8 !amd !am4 !am9 !ame !7p7 !9p9 !pik !7st !9st !spt !mau !9m9 !7m7 !7ts !9ts !tsp !7gl !9gl !glv) !SHOP !NMAG !SET !jew !RW !UNI !RARE !ID FILTLVL>1]:
 ItemDisplay[(NMAG AND (WEAPON OR ARMOR) AND SOCK<2 AND !ETH AND !EDEF) !SHOP !RW !UNI !SET !ID FILTLVL>2]:
 ItemDisplay[(mp5 OR mp4 OR hp5 OR hp4 OR rvs OR tpcl OR tpfl OR tpgl OR tpll OR wms OR yps OR rvs) FILTLVL>3]: 
-ItemDisplay[(RARE (WEAPON OR ARMOR) AND (ETH OR !ETH) !7p7 !9p9 !pik !7st !9st !spt !mau !9m9 !7m7 !7ts !9ts !tsp !7gl !9gl !glv !am3 !am8 !amd !am4 !am9 !ame) !EQ7 !SHOP !MAG !NMAG !SET !rin !amu !jew !RW !UNI !ID FILTLVL>5]:
+ItemDisplay[(RARE (WEAPON OR ARMOR) AND (ETH OR !ETH) !7p7 !9p9 !pik !7st !9st !spt !mau !9m9 !7m7 !7ts !9ts !tsp !7gl !9gl !glv !am3 !am8 !amd !am4 !am9 !ame) !EQ7 !EQ2 !SHOP !MAG !NMAG !SET !rin !amu !jew !RW !UNI !ID FILTLVL>5]:
 ItemDisplay[(MAG (cm2 OR amu)) OR GEM=4 !ID FILTLVL>6]:
 //HORADRIC CUBE MESSAGE
 ItemDisplay[box]: %GOLD%%NAME%%MAP% {%RED%More Circles = Higher Sub Tier %NL%%GOLD%Brown/Gold Uniques = Tier 1 - Leveling/Garbage %NL%%RED%Red Uniques = Tier 2 - Can Slam %NL%%PURPLE%Purple Uniques = Tier 3 - Should Slam %NL%%GREEN%7 Strictness Levels Available! %NL%%WHITE%DH's Personal Ultra-Clean Filter:}
@@ -1864,7 +1864,7 @@ ItemDisplay[9ws UNI !ID !ETH]: %RED%ooo %PURPLE%Hand of Blessed Light %RED%ooo%M
 ItemDisplay[9ws UNI !ID ETH]: %RED%ooo %GRAY%[%WHITE%eth%GRAY%] %PURPLE%Hand of Blessed Light %RED%ooo%MAP%
 ItemDisplay[7sc UNI !ID !ETH]: %RED%oo %PURPLE%Heaven's Light or The Redeemer %RED%oo%MAP%
 ItemDisplay[7sc UNI !ID ETH]: %RED%ooo %GRAY%[%WHITE%eth%GRAY%] %PURPLE%Heaven's Light or %GRAY%[%WHITE%eth%GRAY%] %PURPLE%The Redeemer %RED%ooo%MAP%
-ItemDisplay[7ws UNI !ID !ETH]: %RED%oooo %PURPLE%Astreon's Iron Ward %RED%oooo%MAP%
+ItemDisplay[7ws UNI !ID !ETH]: %SOUNDID-4723%%YELLOW%ooooo %PURPLE%Astreon's Iron Ward %YELLOW%ooooo%MAP%
 ItemDisplay[7ws UNI !ID ETH]: %RED%oooo %GRAY%[%WHITE%eth%GRAY%] %PURPLE%Astreon's Iron Ward %RED%oooo%MAP%
 ItemDisplay[dra UNI !ID !ETH]: %RED%ooo %PURPLE%Jalal's Mane %RED%ooo%MAP%
 ItemDisplay[dra UNI !ID ETH]: %RED%ooo %GRAY%[%WHITE%eth%GRAY%] %RED%Jalal's Mane ooo%MAP%
@@ -2164,6 +2164,8 @@ ItemDisplay[(UNI OR SET) AND !ETH !ID FILTLVL<5]: %NAME%
 ItemDisplay[SET AND ETH !ID FILTLVL<5]: %GRAY%[%WHITE%eth%GRAY%] %GREEN%%NAME%
 ItemDisplay[UNI AND ETH !ID FILTLVL<5]: %GRAY%[%WHITE%eth%GRAY%] %GOLD%%NAME%
 //Rares Worthy
+ItemDisplay[EQ2 RARE !ETH !ID]: %YELLOW%%NAME%
+ItemDisplay[EQ2 RARE ETH !ID]: %GRAY%[%WHITE%eth%GRAY%] %YELLOW%%NAME%
 ItemDisplay[(7p7 OR 9p9 OR pik OR 7st OR 9st OR spt OR mau OR 9m9 OR 7m7) RARE ETH !ID]: %GRAY%[%WHITE%eth%GRAY%] %YELLOW%%NAME%
 ItemDisplay[(7ts OR 9ts OR tsp OR 7gl OR 9gl OR glv) RARE ETH !ID]: %GRAY%[%WHITE%eth%GRAY%] %YELLOW%%NAME%
 ItemDisplay[(am3 OR am8 OR amd OR am4 OR am9 OR ame) RARE ETH !ID]: %GRAY%[%WHITE%eth%GRAY%] %YELLOW%%NAME%
